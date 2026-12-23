@@ -3,8 +3,7 @@
 Install [Madi](https://github.com/companyjupiter/madi) on an Apple silicon Mac:
 
 ```sh
-brew tap companyjupiter/tap
-brew install --cask madi
+brew install --cask companyjupiter/tap/madi
 ```
 
 Upgrade or uninstall it with Homebrew:
