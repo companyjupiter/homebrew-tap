@@ -5,7 +5,7 @@ Release before updating this tap. The Cask must reference immutable release
 bytes, never an Actions artifact.
 
 ```sh
-version=0.4.1
+version=1.0.0
 gh release download "v$version" \
   --repo companyjupiter/madi \
   --pattern "madi-$version-arm64.dmg" \

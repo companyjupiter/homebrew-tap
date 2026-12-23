@@ -14,8 +14,6 @@ brew upgrade --cask madi
 brew uninstall --cask madi
 ```
 
-Madi currently uses an ad-hoc signature. On first launch, open Madi from Finder
-with **Control-click → Open** and confirm the macOS prompt. This step will no
-longer be necessary after Developer ID signing and notarization are enabled.
+Madi is signed with a Developer ID and notarized by Apple.
 
 Release maintainers should follow [docs/releasing.md](docs/releasing.md).
